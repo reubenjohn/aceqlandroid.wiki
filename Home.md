@@ -17,3 +17,7 @@ Welcome to the AceQLAndroid Wiki home! From here, you'll be able to easily explo
 5. [Keeping up-to-date](https://github.com/reubenjohn/aceqlandroid/wiki/Keeping-up-to-date)
 
     This project is subject to massive changes so we recommend using this guide to help you keep up-to-date.
+
+6. [Contributing](https://github.com/reubenjohn/aceqlandroid/wiki/6.-Contributing)
+
+    Think you've got what it takes to contribute back to the project?

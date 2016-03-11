@@ -10,6 +10,6 @@ Welcome to the AceQLAndroid Wiki home! From here, you'll be able to easily explo
 3. [Server setup](https://github.com/reubenjohn/AceQLAndroid/wiki/3.-Server-setup)
 
     There's no point of setting up AceQLAndroid if you don't have an AceQL server. But don't worry, we'll guide you through the process.
-4. Android setup
+4. [Android setup](https://github.com/reubenjohn/AceQLAndroid/wiki/4.-Android-setup)
 
     A complete-ish and easy-to-use guide on how to setup AceQLAndroid in your Android app!

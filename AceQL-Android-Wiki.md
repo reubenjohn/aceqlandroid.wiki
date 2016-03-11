@@ -4,9 +4,9 @@ Welcome to the AceQLAndroid Wiki home! From here, you'll be able to easily explo
 1. Meta
 
     A Wiki about this Wiki. We'll show you how to easily explore this wiki, the conventions we follow and even how you can contribute.
-2. About
+2. [About](https://github.com/reubenjohn/AceQLAndroid/wiki/About)
 
-    What is AceQLAndroid? Is it meant for you?
+    What is AceQLAndroid? How does it work? Is it meant for you?
 3. Server setup
 
     There's no point of setting up AceQLAndroid if you don't have an AceQL server. But don't worry, we'll guide you through the process.

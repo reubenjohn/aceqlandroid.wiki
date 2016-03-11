@@ -13,3 +13,7 @@ Welcome to the AceQLAndroid Wiki home! From here, you'll be able to easily explo
 4. [Android setup](https://github.com/reubenjohn/AceQLAndroid/wiki/4.-Android-setup)
 
     A complete-ish and easy-to-use guide on how to setup AceQLAndroid in your Android app!
+
+5. [Keeping up-to-date](https://github.com/reubenjohn/aceqlandroid/wiki/Keeping-up-to-date)
+
+    This project is subject to massive changes so we recommend using this guide to help you keep up-to-date.

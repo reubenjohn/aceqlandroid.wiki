@@ -1,5 +1,3 @@
-AceQLAndroid Wiki
-=========
 Welcome to the AceQLAndroid Wiki home! From here, you'll be able to easily explore all parts of the Wiki and get an overview of it all.
 
 #Index

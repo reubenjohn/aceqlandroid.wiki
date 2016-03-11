@@ -1,5 +1,3 @@
-About
-===
 What is AceQL?
 ---
 [AceQL](https://www.aceql.com/) is a service that will allow you to connect to remote SQL databases securely from Android and Java desktop using JDBC.

@@ -1,7 +1,7 @@
 Welcome to the AceQLAndroid Wiki home! From here, you'll be able to easily explore all parts of the Wiki and get an overview of it all.
 
 #Index
-1. [Meta](https://github.com/reubenjohn/aceqlandroid/wiki/Meta)
+1. [Meta](https://github.com/reubenjohn/aceqlandroid/wiki/1.-Meta)
 
     A Wiki about this Wiki. We'll show you how to easily explore this wiki, the conventions we follow and even how you can contribute.
 2. [About](https://github.com/reubenjohn/AceQLAndroid/wiki/2.-About)
